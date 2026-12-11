@@ -5,6 +5,7 @@
 
 import request from 'supertest';
 import app from '../../src/app';
+import { User } from '../../src/models/user.model';
 
 // Note: These tests require the database and crypto service to be running
 // Run with: npm test -- --testPathPattern=integration
@@ -89,11 +90,15 @@ describe('API Integration Tests', () => {
       });
 
       it('should reject login with invalid credentials', async () => {
+        // No database in this suite: an unknown email is "no such user".
+        const findOne = jest.spyOn(User, 'findOne').mockResolvedValue(null);
+
         const response = await request(app)
           .post('/api/auth/login')
           .send({ email: 'nonexistent@example.com', password: 'wrongpassword' });
 
         expect(response.status).toBe(401);
+        findOne.mockRestore();
       });
     });
 

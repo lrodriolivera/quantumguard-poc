@@ -68,6 +68,7 @@ function row(fields: Record<string, any>): any {
 const OWNER = row({ id: 'owner-1', email: 'owner@example.com', plan: 'free', fullName: 'Rene Owner' });
 const DOC = row({
   id: 'doc-1', filename: 'contrato.pdf', original_path: '/u/contrato.pdf', file_hash: 'hash-1', user_id: 'owner-1',
+  mime_type: 'application/pdf',
   update: undefined,
 });
 
@@ -155,6 +156,20 @@ describe('createEnvelope', () => {
 
     expect(res.status).toHaveBeenCalledWith(201);
     expect(body(res).envelope).toBeDefined();
+  });
+
+  it('rejects a document that is not a PDF', async () => {
+    mocked(User.findByPk).mockResolvedValue(OWNER);
+    mocked(Document.findOne).mockResolvedValue({ ...DOC, mime_type: 'text/plain' });
+    const res = mockRes();
+
+    await envelopesController.createEnvelope(
+      req({ body: { document_id: 'doc-1', signers: [{ name: 'Rene Owner', email: 'owner@example.com' }] } }),
+      res,
+    );
+
+    expect(res.status).toHaveBeenCalledWith(400);
+    expect(Envelope.create).not.toHaveBeenCalled();
   });
 
   it('parallel mode notifies every signer immediately', async () => {
