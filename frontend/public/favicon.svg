@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<rect width="64" height="64" rx="13" fill="#10243E"/>
+<g transform="translate(8.96 8.96) scale(0.4608)">
+<g fill="#4A6A97">
+<circle cx="11" cy="80" r="5.4"/>
+<circle cx="29" cy="20" r="5.4"/>
+<circle cx="50" cy="50" r="5.4"/>
+<circle cx="59" cy="20" r="5.4"/>
+<circle cx="71" cy="80" r="5.4"/>
+<circle cx="80" cy="50" r="5.4"/>
+</g>
+<polyline points="20,50 41,80 89,20" fill="none" stroke="#F5F7F8" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#F5F7F8">
+<circle cx="20" cy="50" r="9"/>
+<circle cx="41" cy="80" r="9"/>
+<circle cx="89" cy="20" r="9"/>
+</g>
+</g>
+</svg>
