@@ -62,7 +62,7 @@ export default function Dashboard() {
           Bienvenido, {user?.firstName || 'Usuario'}!
         </h1>
         <p className="mt-2 text-gray-600">
-          Gestiona tus documentos con firmas digitales post-cuanticas seguras.
+          Gestiona tus documentos con firma electrónica post-cuántica.
         </p>
       </div>
 

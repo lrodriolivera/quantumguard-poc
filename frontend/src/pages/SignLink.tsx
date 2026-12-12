@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Shield, Mail, CheckCircle, XCircle, FileText, Clock } from 'lucide-react';
+import { Mail, CheckCircle, XCircle, FileText, Clock } from 'lucide-react';
 import { signLinkService } from '../services/envelope.service';
 import { Card, CardContent, CardHeader, CardTitle, Button, Input, Alert, Spinner } from '../components/ui';
 import type { PublicSignerInfo } from '../types';
+import { BrandMark } from '../components/ui/BrandMark';
 
 type Step = 'loading' | 'error' | 'otp' | 'confirm' | 'signed' | 'declined';
 
@@ -104,7 +105,7 @@ export default function SignLink() {
   return (
     <div className="max-w-xl mx-auto px-4 sm:px-6 py-10">
       <div className="flex items-center space-x-3 mb-6">
-        <Shield className="w-7 h-7 text-quantum-600" />
+        <BrandMark className="w-7 h-7" />
         <span className="text-lg font-bold text-gray-900">QuantumGuard</span>
       </div>
 

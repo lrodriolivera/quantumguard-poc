@@ -15,7 +15,7 @@ export default function Layout() {
               &copy; 2026 QuantumGuard AI - Postcuantica. Todos los derechos reservados.
             </p>
             <p className="text-gray-400 text-sm mt-2 md:mt-0">
-              Firmas digitales post-cuanticas seguras con ML-DSA (Dilithium)
+              Firma electrónica post-cuántica con ML-DSA (NIST FIPS 204)
             </p>
           </div>
           <div className="flex justify-center md:justify-start gap-4 mt-4 pt-4 border-t border-gray-100">

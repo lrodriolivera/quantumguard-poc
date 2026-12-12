@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Shield, Eye, EyeOff } from 'lucide-react';
+import { Eye, EyeOff } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { Button, Input, Alert } from '../components/ui';
+import { BrandMark } from '../components/ui/BrandMark';
 
 export default function Login() {
   const [email, setEmail] = useState('');
@@ -41,10 +42,10 @@ export default function Login() {
         {/* Logo */}
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center space-x-2">
-            <Shield className="w-12 h-12 text-quantum-600" />
+            <BrandMark className="w-12 h-12" />
             <span className="text-3xl font-bold text-gray-900">QuantumGuard</span>
           </Link>
-          <p className="mt-2 text-gray-600">Firmas digitales post-cuanticas</p>
+          <p className="mt-2 text-gray-600">Firma electrónica post-cuántica</p>
         </div>
 
         {/* Form Card */}

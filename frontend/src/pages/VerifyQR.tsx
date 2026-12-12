@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
-import { Shield, CheckCircle, XCircle, FileText } from 'lucide-react';
+import { CheckCircle, XCircle, FileText } from 'lucide-react';
 import { documentService } from '../services/document.service';
 import { Card, CardContent, CardHeader, CardTitle, Spinner } from '../components/ui';
 import type { VerificationResult } from '../types';
+import { BrandMark } from '../components/ui/BrandMark';
 
 type Step = 'loading' | 'error' | 'result';
 
@@ -38,7 +39,7 @@ export default function VerifyQR() {
   return (
     <div className="max-w-xl mx-auto px-4 sm:px-6 py-10">
       <div className="flex items-center space-x-3 mb-6">
-        <Shield className="w-7 h-7 text-quantum-600" />
+        <BrandMark className="w-7 h-7" />
         <span className="text-lg font-bold text-gray-900">QuantumGuard</span>
       </div>
 

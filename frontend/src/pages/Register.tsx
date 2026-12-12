@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Shield, Eye, EyeOff } from 'lucide-react';
+import { Eye, EyeOff } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { Button, Input, Alert } from '../components/ui';
+import { BrandMark } from '../components/ui/BrandMark';
 
 export default function Register() {
   const [formData, setFormData] = useState({
@@ -67,7 +68,7 @@ export default function Register() {
         {/* Logo */}
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center space-x-2">
-            <Shield className="w-12 h-12 text-quantum-600" />
+            <BrandMark className="w-12 h-12" />
             <span className="text-3xl font-bold text-gray-900">QuantumGuard</span>
           </Link>
           <p className="mt-2 text-gray-600">Crea tu cuenta segura</p>

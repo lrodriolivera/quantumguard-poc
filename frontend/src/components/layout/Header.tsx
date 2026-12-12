@@ -1,9 +1,10 @@
 import { Link, useNavigate } from 'react-router-dom';
-import { Shield, User, LogOut, Menu, X, Globe, ChevronDown } from 'lucide-react';
+import { User, LogOut, Menu, X, Globe, ChevronDown } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import { useCountry, type SelectableCountry } from '../../context/CountryContext';
 import Button from '../ui/Button';
+import { BrandMark } from '../ui/BrandMark';
 
 const COUNTRY_INFO: Record<SelectableCountry, { name: string; path: string }> = {
   CL: { name: 'Chile', path: '/cl' },
@@ -87,7 +88,7 @@ export default function Header() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <Shield className="w-8 h-8 text-quantum-600" />
+            <BrandMark className="w-8 h-8" />
             <span className="text-xl font-bold text-gray-900">QuantumGuard</span>
           </Link>
 
