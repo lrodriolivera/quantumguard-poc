@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { FileWarning } from 'lucide-react';
 
-const LAST_UPDATED = '20 de octubre de 2026';
+const LAST_UPDATED = '12 de diciembre de 2026';
 
 export default function TermsOfUse() {
   return (
@@ -13,24 +13,27 @@ export default function TermsOfUse() {
         <section className="mb-10">
           <h2 className="text-xl font-semibold text-gray-900 mb-3">1. Qué es QuantumGuard</h2>
           <p className="text-gray-700 leading-relaxed">
-            QuantumGuard es una plataforma de firma electrónica que permite firmar y verificar
-            documentos digitalmente. Ofrecemos dos modalidades de firma con distinto valor
-            jurídico y nivel de verificación de identidad:
+            QuantumGuard es una plataforma de firma electrónica simple que permite firmar y
+            verificar documentos digitalmente. QuantumGuard no es un prestador de servicios de
+            certificación acreditado en Chile ni una Entidad de Certificación Digital acreditada
+            en Colombia; por eso sus firmas no constituyen firma electrónica avanzada ni firma
+            digital certificada. Cada firma reúne dos elementos:
           </p>
           <ul className="list-disc pl-6 mt-3 space-y-2 text-gray-700">
             <li>
-              <strong>Firma simple:</strong> consentimiento expreso registrado mediante
-              verificación del correo electrónico del firmante (código de un solo uso, OTP) y
-              trazabilidad (IP, fecha/hora, hash del documento). Equivalente funcional a un
+              <strong>Consentimiento verificable:</strong> consentimiento expreso registrado
+              mediante verificación del correo electrónico del firmante (código de un solo uso,
+              OTP) y trazabilidad (IP, fecha/hora, hash del documento). Equivalente funcional a un
               "acepto" con evidencia verificable, pensado para contratos, acuerdos comerciales,
               cotizaciones, políticas internas y documentos donde la ley no exige una formalidad
               reforzada.
             </li>
             <li>
-              <strong>Firma avanzada / criptográfica post-cuántica:</strong> firma digital
-              generada con algoritmos ML-DSA (Dilithium) e híbridos ML-DSA+ECDSA, con certificado
-              emitido por la jerarquía de Autoridad Certificadora de QuantumGuard, sello de tiempo
-              (RFC 3161) y verificación criptográfica de integridad.
+              <strong>Protección criptográfica post-cuántica:</strong> firma generada con
+              algoritmos ML-DSA e híbridos ML-DSA+ECDSA, con certificado emitido por la jerarquía
+              de Autoridad Certificadora propia de QuantumGuard (no acreditada), sello de tiempo
+              (RFC 3161) y verificación criptográfica de integridad. Refuerza la evidencia
+              técnica, pero no cambia la categoría legal de la firma.
             </li>
           </ul>
         </section>
@@ -102,7 +105,7 @@ export default function TermsOfUse() {
             Al usar QuantumGuard, declaras que la información que proporcionas (identidad, correo
             electrónico, documentos) es veraz, y que tienes la facultad legal para firmar o
             solicitar la firma de los documentos que subes a la plataforma. Eres responsable de
-            elegir la modalidad de firma adecuada para cada documento.
+            comprobar que la firma electrónica simple es adecuada para cada documento.
           </p>
         </section>
 
@@ -111,7 +114,7 @@ export default function TermsOfUse() {
           <p className="text-gray-700 leading-relaxed">
             El servicio se ofrece "tal cual". No garantizamos disponibilidad ininterrumpida.
             QuantumGuard no es responsable por el uso de documentos firmados fuera del alcance
-            legal de cada modalidad de firma descrita en estos Términos.
+            legal de la firma electrónica simple descrita en estos Términos.
           </p>
         </section>
 

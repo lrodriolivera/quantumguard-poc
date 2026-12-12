@@ -96,7 +96,7 @@ async function showBadge(page, text, position = 'top-right', durationMs = 3000) 
 
     await page.evaluate(() => window.scrollBy({ top: 450, behavior: 'smooth' }));
     await sleep(1000);
-    await showBadge(page, 'Algoritmos certificados por NIST — Resistentes a computadoras cuanticas', 'top-right', 3500);
+    await showBadge(page, 'Algoritmos estandarizados por NIST — Resistentes a computadoras cuanticas', 'top-right', 3500);
     await sleep(4000);
 
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'smooth' }));
@@ -173,7 +173,7 @@ async function showBadge(page, text, position = 'top-right', durationMs = 3000) 
     console.log('  -> Firma completada');
     await sleep(1500);
 
-    await showBadge(page, 'Firma completada en < 1 segundo — 2,600+ firmas/seg', 'center', 4000);
+    await showBadge(page, 'Firma completada en < 1 segundo', 'center', 4000);
     await sleep(2000);
 
     // Scroll to show signature details

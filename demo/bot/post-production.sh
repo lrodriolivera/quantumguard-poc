@@ -43,8 +43,8 @@ echo "[3/4] Generando outro..."
 ffmpeg -y -f lavfi -i "color=c=0x1a1a2e:s=1280x720:d=6,format=yuv420p" \
   -vf " \
     drawtext=fontfile=$FONT:text='QuantumGuard AI':fontcolor=white:fontsize=48:x=(w-text_w)/2:y=(h-text_h)/2-100:enable='gte(t,0.5)', \
-    drawtext=fontfile=$FONT_LIGHT:text='2,600+ firmas/seg  |  5,100+ verificaciones/seg':fontcolor=0xaabbff:fontsize=22:x=(w-text_w)/2:y=(h-text_h)/2-30:enable='gte(t,1.2)', \
-    drawtext=fontfile=$FONT_LIGHT:text='Algoritmos NIST-certified  |  Quantum-resistant  |  50+ anos de validez':fontcolor=0x8899cc:fontsize=18:x=(w-text_w)/2:y=(h-text_h)/2+20:enable='gte(t,2)', \
+    drawtext=fontfile=$FONT_LIGHT:text='En benchmark  |  2,600+ firmas/seg  |  5,100+ verificaciones/seg':fontcolor=0xaabbff:fontsize=22:x=(w-text_w)/2:y=(h-text_h)/2-30:enable='gte(t,1.2)', \
+    drawtext=fontfile=$FONT_LIGHT:text='Algoritmos estandarizados por NIST  |  Quantum-resistant  |  50+ anos de validez':fontcolor=0x8899cc:fontsize=18:x=(w-text_w)/2:y=(h-text_h)/2+20:enable='gte(t,2)', \
     drawtext=fontfile=$FONT_LIGHT:text='Caso de validacion: Paraguay Bank — 2.2M clientes':fontcolor=0x66cc88:fontsize=20:x=(w-text_w)/2:y=(h-text_h)/2+80:enable='gte(t,2.8)', \
     drawtext=fontfile=$FONT:text='postcuantica.io':fontcolor=0x6688ff:fontsize=28:x=(w-text_w)/2:y=(h-text_h)/2+150:enable='gte(t,3.5)', \
     drawtext=fontfile=$FONT_LIGHT:text='info@postcuantica.io':fontcolor=0x8899aa:fontsize=16:x=(w-text_w)/2:y=(h-text_h)/2+200:enable='gte(t,4)', \

@@ -68,7 +68,7 @@
    - Detalles: algoritmo, timestamp, estado quantum-safe
 
 **Puntos clave:**
-- "2,600+ firmas por segundo"
+- "2,600+ firmas por segundo en benchmark del motor criptografico (no del servicio completo)"
 - "Firma valida por 50+ anos"
 - "Resistente a computadoras cuanticas"
 
@@ -119,12 +119,11 @@
 **Preguntas frecuentes:**
 
 1. **"Es seguro?"**
-   - Certificado por NIST
-   - Mismo nivel de seguridad que bancos
+   - Algoritmos estandarizados por NIST (FIPS 204 y 205)
    - Resistente a ataques cuanticos
 
 2. **"Que tan rapido es?"**
-   - 2,600 firmas por segundo
+   - 2,600 firmas por segundo en benchmark del motor criptografico
    - Verificacion en < 1ms
 
 3. **"Puedo integrarlo con mi sistema?"**

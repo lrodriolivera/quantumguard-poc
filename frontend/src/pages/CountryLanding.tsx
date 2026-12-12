@@ -64,7 +64,7 @@ const CONTENT: Record<SelectableCountry, CountryContent> = {
       badge: 'bg-white/10 text-cl-100',
       silhouette: 'text-cl-600',
       ctaSection: 'bg-cl-950',
-      ctaButton: 'bg-cl-accent text-white border-2 border-cl-accent hover:bg-red-700 hover:border-red-700',
+      ctaButton: 'bg-cl-accent! text-white border-2 border-cl-accent hover:bg-red-700! hover:border-red-700',
       canCard: 'border-cl-200 bg-cl-50',
       cannotCard: 'border-amber-200 bg-amber-50',
     },
@@ -90,7 +90,7 @@ const CONTENT: Record<SelectableCountry, CountryContent> = {
       badge: 'bg-white/10 text-co-100',
       silhouette: 'text-co-700',
       ctaSection: 'bg-co-ink-950',
-      ctaButton: 'bg-co-400 text-co-ink-950 border-2 border-co-400 hover:bg-co-300 hover:border-co-300',
+      ctaButton: 'bg-co-400! text-co-ink-950! border-2 border-co-400 hover:bg-co-300! hover:border-co-300',
       canCard: 'border-co-200 bg-co-50',
       cannotCard: 'border-amber-200 bg-amber-50',
     },
@@ -313,7 +313,7 @@ export default function CountryLanding({ country }: CountryLandingProps) {
             Únete a quienes ya protegen sus documentos con tecnología post-cuántica.
           </p>
           <Link to="/register">
-            <Button size="lg" className="bg-white text-gray-900 hover:bg-gray-100" rightIcon={<ArrowRight className="w-5 h-5" />}>
+            <Button size="lg" className="bg-white! text-gray-900! hover:bg-gray-100!" rightIcon={<ArrowRight className="w-5 h-5" />}>
               Crear Cuenta
             </Button>
           </Link>
