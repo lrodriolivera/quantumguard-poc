@@ -20,7 +20,7 @@ interface CountryContent {
   silhouette: string;
   canSign: string[];
   cannotSign: string[];
-  advancedNote: string;
+  legalNote: string;
   classes: {
     hero: string;
     heroAccentText: string;
@@ -53,11 +53,11 @@ const CONTENT: Record<SelectableCountry, CountryContent> = {
       'Contratos comerciales, acuerdos de servicios y cotizaciones.',
       'Políticas internas, NDA y acuerdos de confidencialidad.',
       'Finiquitos y documentos laborales que no exijan escritura pública.',
-      'Cualquier acto civil o comercial que la ley no reserve a notario — con firma avanzada, equivalente a la manuscrita.',
+      'Otros documentos para los que la ley no exija firma electrónica avanzada ni una formalidad reforzada.',
     ],
     cannotSign: CANNOT_SIGN_COMMON,
-    advancedNote:
-      'La firma simple tiene valor probatorio y se admite como prueba en juicio. La firma avanzada post-cuántica de QuantumGuard — certificada por nuestra jerarquía de CA — equivale a la firma manuscrita para la generalidad de los actos, salvo las excepciones de la izquierda.',
+    legalNote:
+      'QuantumGuard ofrece firma electrónica simple: tiene valor probatorio y se admite como prueba en juicio conforme a las reglas generales. La firma electrónica avanzada, que equivale a la manuscrita, exige un prestador acreditado ante la Subsecretaría de Economía; QuantumGuard no es un prestador acreditado.',
     classes: {
       hero: 'bg-gradient-to-br from-cl-700 via-cl-800 to-cl-950',
       heroAccentText: 'text-cl-accent',
@@ -79,11 +79,11 @@ const CONTENT: Record<SelectableCountry, CountryContent> = {
       'Contratos comerciales, acuerdos de servicios y cotizaciones.',
       'Políticas internas, NDA y acuerdos de confidencialidad.',
       'Actas y documentos internos que no exijan escritura pública.',
-      'Cualquier acto civil o comercial — con firma digital (PKI), con presunción legal de equivalencia a la firma manuscrita.',
+      'Otros documentos para los que la ley no exija firma digital certificada ni una formalidad reforzada.',
     ],
     cannotSign: CANNOT_SIGN_COMMON,
-    advancedNote:
-      'La firma electrónica simple es admisible como medio de prueba; su valor depende de la fiabilidad del método usado para identificar al firmante. La firma digital de QuantumGuard, basada en PKI, goza de presunción legal de equivalencia con la firma manuscrita, salvo las excepciones de la izquierda.',
+    legalNote:
+      'QuantumGuard ofrece firma electrónica simple: es admisible como medio de prueba y su valor depende de la fiabilidad del método usado para identificar al firmante. La firma digital con presunción legal de equivalencia con la manuscrita exige una Entidad de Certificación Digital acreditada ante el ONAC; QuantumGuard no es una entidad acreditada.',
     classes: {
       hero: 'bg-gradient-to-br from-co-ink-700 via-co-ink-800 to-co-ink-950',
       heroAccentText: 'text-co-400',
@@ -102,22 +102,24 @@ const FEATURES = [
     icon: Shield,
     title: 'Post-Cuántico',
     description:
-      'Algoritmos ML-DSA (Dilithium) certificados por NIST, resistentes a ataques de computadoras cuánticas.',
+      'Algoritmos ML-DSA estandarizados por NIST (FIPS 204), diseñados para resistir ataques de computadoras cuánticas.',
   },
   {
     icon: Lock,
-    title: 'Seguridad Máxima',
-    description: 'Protección criptográfica de nivel militar para tus documentos más importantes.',
+    title: 'Firma híbrida',
+    description:
+      'Por defecto, cada firma combina ML-DSA con ECDSA P-256 y lleva un sello de tiempo RFC 3161.',
   },
   {
     icon: Zap,
-    title: 'Ultra Rápido',
-    description: 'Firma documentos en milisegundos. Más de 2,600 firmas por segundo.',
+    title: 'Sin instalación',
+    description: 'Firma desde el navegador. Tus firmantes no necesitan crear una cuenta.',
   },
   {
     icon: CheckCircle,
-    title: 'Verificación Instantánea',
-    description: 'Verifica la autenticidad de cualquier documento firmado al instante.',
+    title: 'Verificación pública',
+    description:
+      'Cada documento firmado lleva un código QR para comprobar la firma sin crear una cuenta.',
   },
 ];
 
@@ -130,12 +132,12 @@ const STEPS = [
   {
     icon: Shield,
     title: 'Firma con ML-DSA',
-    description: 'Aplicamos una firma digital post-cuántica en milisegundos.',
+    description: 'Aplicamos una firma electrónica post-cuántica con sello de tiempo.',
   },
   {
     icon: Search,
     title: 'Verifica cuando quieras',
-    description: 'Cualquiera puede verificar la autenticidad del documento.',
+    description: 'Cualquiera puede comprobar la firma con el código QR del documento.',
   },
 ];
 
@@ -163,12 +165,13 @@ export default function CountryLanding({ country }: CountryLandingProps) {
               <span className="text-sm font-medium">{content.name} · {content.legalBasis}</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              Firma digital post-cuántica{' '}
+              Firma electrónica post-cuántica{' '}
               <span className={content.classes.heroAccentText}>para {content.name}</span>
             </h1>
             <p className="text-xl text-white/80 mb-10 max-w-2xl mx-auto">
-              Certificado emitido por {content.caName}, con validez bajo la {content.legalBasis}.
-              Seguridad garantizada incluso contra computadoras cuánticas.
+              Firma electrónica simple, reconocida por la {content.legalBasis}. Certificado
+              emitido por {content.caName}, una autoridad certificadora propia y no acreditada.
+              Diseñada para resistir ataques de computadoras cuánticas.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/register">
@@ -207,7 +210,7 @@ export default function CountryLanding({ country }: CountryLandingProps) {
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
               ¿Qué puedes firmar en {content.name}?
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">{content.advancedNote}</p>
+            <p className="text-gray-600 max-w-2xl mx-auto">{content.legalNote}</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -255,8 +258,8 @@ export default function CountryLanding({ country }: CountryLandingProps) {
           <div className="text-center mb-16">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">¿Por qué QuantumGuard?</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              La primera plataforma de firmas digitales preparada para la era cuántica en
-              Latinoamérica.
+              Firma electrónica con criptografía post-cuántica estandarizada por NIST, para Chile
+              y Colombia.
             </p>
           </div>
 
