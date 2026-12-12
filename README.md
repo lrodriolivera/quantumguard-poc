@@ -180,7 +180,6 @@ quantumguard-poc/
 │   ├── pki.py          # X.509 certificates
 │   └── pdf_seal.py     # PDF quantum seal
 ├── database/           # SQL schemas + seeds
-├── demo/               # Video demo + pitch deck
 ├── docker-compose.yml  # Desarrollo
 └── docker-compose.prod.yml  # Producción
 ```
