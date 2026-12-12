@@ -101,7 +101,7 @@ export default function Dashboard() {
               <div>
                 <h3 className="text-xl font-semibold mb-2">Firmar Documento</h3>
                 <p className="text-quantum-100 mb-4">
-                  Firma con ML-DSA o SLH-DSA (SPHINCS+) post-cuantico.
+                  Firma con ML-DSA o SLH-DSA (SPHINCS+) post-cuántico.
                 </p>
                 <Link to="/sign">
                   <Button
@@ -145,7 +145,7 @@ export default function Dashboard() {
           <CardContent>
             <div className="flex items-start justify-between">
               <div>
-                <h3 className="text-xl font-semibold mb-2">Encapsulacion KEM</h3>
+                <h3 className="text-xl font-semibold mb-2">Encapsulación KEM</h3>
                 <p className="text-amber-100 mb-4">
                   Explora ML-KEM (Kyber) para intercambio de claves.
                 </p>
@@ -188,7 +188,7 @@ export default function Dashboard() {
           ) : documents.length === 0 ? (
             <div className="py-8 text-center">
               <FileText className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-              <p className="text-gray-500">No tienes documentos aun.</p>
+              <p className="text-gray-500">No tienes documentos aún.</p>
               <Link to="/sign" className="text-quantum-600 hover:text-quantum-700 text-sm">
                 Sube tu primer documento
               </Link>

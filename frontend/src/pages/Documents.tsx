@@ -389,8 +389,8 @@ export default function Documents() {
             <Trash2 className="w-6 h-6 text-red-600" />
           </div>
           <p className="text-gray-600 mb-6">
-            Estas seguro de que deseas eliminar "{deleteModal?.originalName || deleteModal?.filename}"?
-            Esta accion no se puede deshacer.
+            ¿Estás seguro de que deseas eliminar "{deleteModal?.originalName || deleteModal?.filename}"?
+            Esta acción no se puede deshacer.
           </p>
           <div className="flex space-x-3 justify-center">
             <Button variant="outline" onClick={() => setDeleteModal(null)}>

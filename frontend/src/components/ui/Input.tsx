@@ -9,7 +9,14 @@ interface InputProps extends InputHTMLAttributes<HTMLInputElement> {
 
 const Input = forwardRef<HTMLInputElement, InputProps>(
   ({ className = '', label, error, helperText, id, ...props }, ref) => {
-    const inputId = id || label?.toLowerCase().replace(/\s+/g, '-');
+    // Identificador ASCII estable: "Contraseña" -> "contrasena" (los selectores no dependen de las tildes).
+    const inputId =
+      id ||
+      label
+        ?.toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/\s+/g, '-');
 
     return (
       <div className="w-full">

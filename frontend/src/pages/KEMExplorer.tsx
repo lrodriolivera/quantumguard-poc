@@ -14,7 +14,7 @@ const KEM_ALGORITHMS = [
   {
     id: 'ML-KEM-512',
     name: 'ML-KEM-512 (Kyber512)',
-    description: 'Nivel 1 - Rapido, menor seguridad',
+    description: 'Nivel 1 - Rápido, menor seguridad',
     level: 1,
   },
   {
@@ -26,7 +26,7 @@ const KEM_ALGORITHMS = [
   {
     id: 'ML-KEM-1024',
     name: 'ML-KEM-1024 (Kyber1024)',
-    description: 'Nivel 5 - Maxima seguridad',
+    description: 'Nivel 5 - Máxima seguridad',
     level: 5,
   },
 ];
@@ -90,7 +90,7 @@ export default function KEMExplorer() {
       }));
       setStep('encapsulated');
     } catch (err: any) {
-      setError(err.response?.data?.message || 'Error en encapsulacion');
+      setError(err.response?.data?.message || 'Error en encapsulación');
     } finally {
       setIsLoading(false);
     }
@@ -107,7 +107,7 @@ export default function KEMExplorer() {
       }));
       setStep('verified');
     } catch (err: any) {
-      setError(err.response?.data?.message || 'Error en decapsulacion');
+      setError(err.response?.data?.message || 'Error en decapsulación');
     } finally {
       setIsLoading(false);
     }
@@ -127,10 +127,10 @@ export default function KEMExplorer() {
       <div className="mb-8">
         <div className="flex items-center space-x-3 mb-2">
           <Key className="w-8 h-8 text-amber-600" />
-          <h1 className="text-3xl font-bold text-gray-900">Encapsulacion de Claves</h1>
+          <h1 className="text-3xl font-bold text-gray-900">Encapsulación de Claves</h1>
         </div>
         <p className="text-gray-600">
-          Explora ML-KEM (CRYSTALS-Kyber, FIPS 203) para intercambio de claves post-cuantico.
+          Explora ML-KEM (CRYSTALS-Kyber, FIPS 203) para intercambio de claves post-cuántico.
         </p>
       </div>
 
@@ -203,7 +203,7 @@ export default function KEMExplorer() {
           <CardContent className="py-0 space-y-3">
             <div className="bg-gray-50 rounded-lg p-3">
               <div className="flex items-center justify-between mb-1">
-                <span className="text-xs font-medium text-gray-500">Clave Publica</span>
+                <span className="text-xs font-medium text-gray-500">Clave Pública</span>
                 <button onClick={() => copyToClipboard(kemState.publicKey, 'pk')} className="text-xs text-quantum-600 hover:text-quantum-700 flex items-center">
                   <Copy className="w-3 h-3 mr-1" />{copied === 'pk' ? 'Copiado!' : 'Copiar'}
                 </button>
@@ -238,7 +238,7 @@ export default function KEMExplorer() {
           <CardHeader>
             <CardTitle className="flex items-center space-x-2">
               <CheckCircle className="w-5 h-5 text-green-500" />
-              <span>3. Encapsulacion Completada</span>
+              <span>3. Encapsulación Completada</span>
             </CardTitle>
           </CardHeader>
           <CardContent className="py-0 space-y-3">
@@ -268,7 +268,7 @@ export default function KEMExplorer() {
           <CardHeader>
             <CardTitle className="flex items-center space-x-2">
               <CheckCircle className="w-5 h-5 text-green-500" />
-              <span>4. Decapsulacion Completada</span>
+              <span>4. Decapsulación Completada</span>
             </CardTitle>
           </CardHeader>
           <CardContent className="py-0 space-y-3">
@@ -283,7 +283,7 @@ export default function KEMExplorer() {
                   <CheckCircle className="w-8 h-8 text-green-600 mx-auto mb-2" />
                   <p className="font-bold text-green-800">Shared Secrets Coinciden</p>
                   <p className="text-sm text-green-700 mt-1">
-                    Intercambio de claves post-cuantico exitoso con {selectedAlgorithm}
+                    Intercambio de claves post-cuántico exitoso con {selectedAlgorithm}
                   </p>
                 </>
               ) : (
@@ -303,11 +303,11 @@ export default function KEMExplorer() {
       {/* Info Card */}
       <Card className="bg-gray-50 border-gray-200">
         <CardContent>
-          <h4 className="font-semibold text-gray-900 mb-2">Que es ML-KEM (Kyber)?</h4>
+          <h4 className="font-semibold text-gray-900 mb-2">¿Qué es ML-KEM (Kyber)?</h4>
           <p className="text-sm text-gray-600">
-            ML-KEM (FIPS 203) es un mecanismo de encapsulacion de claves basado en lattices,
+            ML-KEM (FIPS 203) es un mecanismo de encapsulación de claves basado en lattices,
             estandarizado por NIST. Permite que dos partes establezcan una clave secreta compartida
-            de forma segura, resistente a ataques de computadoras cuanticas. El shared secret
+            de forma segura, resistente a ataques de computadoras cuánticas. El shared secret
             generado puede usarse como clave AES-256 para cifrar comunicaciones.
           </p>
         </CardContent>

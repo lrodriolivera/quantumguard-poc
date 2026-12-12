@@ -33,7 +33,7 @@ export default function Register() {
 
     // Validation
     if (formData.password !== formData.confirmPassword) {
-      setError('Las contrasenas no coinciden');
+      setError('Las contraseñas no coinciden');
       return;
     }
 
@@ -103,7 +103,7 @@ export default function Register() {
                 label="Apellido"
                 value={formData.lastName}
                 onChange={handleChange}
-                placeholder="Perez"
+                placeholder="Pérez"
                 required
               />
             </div>
@@ -111,7 +111,7 @@ export default function Register() {
             <Input
               type="email"
               name="email"
-              label="Correo electronico"
+              label="Correo electrónico"
               value={formData.email}
               onChange={handleChange}
               placeholder="tu@email.com"
@@ -123,7 +123,7 @@ export default function Register() {
               <Input
                 type={showPassword ? 'text' : 'password'}
                 name="password"
-                label="Contrasena"
+                label="Contraseña"
                 value={formData.password}
                 onChange={handleChange}
                 placeholder="Mínimo 8 caracteres"
@@ -142,10 +142,10 @@ export default function Register() {
             <Input
               type={showPassword ? 'text' : 'password'}
               name="confirmPassword"
-              label="Confirmar contrasena"
+              label="Confirmar contraseña"
               value={formData.confirmPassword}
               onChange={handleChange}
-              placeholder="Repite tu contrasena"
+              placeholder="Repite tu contraseña"
               required
               autoComplete="new-password"
             />
@@ -162,12 +162,12 @@ export default function Register() {
 
           <div className="mt-6 text-center">
             <p className="text-gray-600">
-              Ya tienes cuenta?{' '}
+              ¿Ya tienes cuenta?{' '}
               <Link
                 to="/login"
                 className="text-quantum-600 hover:text-quantum-700 font-medium"
               >
-                Inicia sesion
+                Inicia sesión
               </Link>
             </p>
           </div>

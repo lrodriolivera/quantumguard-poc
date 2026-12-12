@@ -51,7 +51,7 @@ export default function Login() {
         {/* Form Card */}
         <div className="bg-white rounded-2xl shadow-xl p-8">
           <h1 className="text-2xl font-bold text-gray-900 mb-6 text-center">
-            Iniciar Sesion
+            Iniciar Sesión
           </h1>
 
           {error && (
@@ -63,7 +63,7 @@ export default function Login() {
           <form onSubmit={handleSubmit} className="space-y-6">
             <Input
               type="email"
-              label="Correo electronico"
+              label="Correo electrónico"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="tu@email.com"
@@ -74,10 +74,10 @@ export default function Login() {
             <div className="relative">
               <Input
                 type={showPassword ? 'text' : 'password'}
-                label="Contrasena"
+                label="Contraseña"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="Tu contrasena"
+                placeholder="Tu contraseña"
                 required
                 autoComplete="current-password"
               />
@@ -96,18 +96,18 @@ export default function Login() {
               size="lg"
               isLoading={isLoading}
             >
-              Iniciar Sesion
+              Iniciar Sesión
             </Button>
           </form>
 
           <div className="mt-6 text-center">
             <p className="text-gray-600">
-              No tienes cuenta?{' '}
+              ¿No tienes cuenta?{' '}
               <Link
                 to="/register"
                 className="text-quantum-600 hover:text-quantum-700 font-medium"
               >
-                Registrate aqui
+                Regístrate aquí
               </Link>
             </p>
           </div>

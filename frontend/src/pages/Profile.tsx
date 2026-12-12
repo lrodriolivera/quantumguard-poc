@@ -59,12 +59,12 @@ export default function Profile() {
 
   const handleChangePassword = async () => {
     if (passwordData.newPassword !== passwordData.confirmPassword) {
-      setMessage({ type: 'error', text: 'Las contrasenas no coinciden' });
+      setMessage({ type: 'error', text: 'Las contraseñas no coinciden' });
       return;
     }
 
     if (passwordData.newPassword.length < 6) {
-      setMessage({ type: 'error', text: 'La contrasena debe tener al menos 6 caracteres' });
+      setMessage({ type: 'error', text: 'La contraseña debe tener al menos 6 caracteres' });
       return;
     }
 
@@ -82,9 +82,9 @@ export default function Profile() {
         newPassword: '',
         confirmPassword: '',
       });
-      setMessage({ type: 'success', text: 'Contrasena actualizada correctamente' });
+      setMessage({ type: 'success', text: 'Contraseña actualizada correctamente' });
     } catch {
-      setMessage({ type: 'error', text: 'Error al cambiar la contrasena' });
+      setMessage({ type: 'error', text: 'Error al cambiar la contraseña' });
     } finally {
       setIsSaving(false);
     }
@@ -97,7 +97,7 @@ export default function Profile() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-gray-900">Mi Perfil</h1>
-        <p className="text-gray-600 mt-1">Administra tu informacion personal</p>
+        <p className="text-gray-600 mt-1">Administra tu información personal</p>
       </div>
 
       {message && (
@@ -114,7 +114,7 @@ export default function Profile() {
       <Card className="mb-6">
         <CardHeader>
           <div className="flex items-center justify-between">
-            <CardTitle>Informacion Personal</CardTitle>
+            <CardTitle>Información Personal</CardTitle>
             {!isEditing && (
               <Button variant="outline" size="sm" onClick={() => setIsEditing(true)}>
                 Editar
@@ -142,11 +142,11 @@ export default function Profile() {
                 />
               </div>
               <Input
-                label="Correo electronico"
+                label="Correo electrónico"
                 type="email"
                 value={formData.email}
                 disabled
-                helperText="El correo electronico no se puede cambiar"
+                helperText="El correo electrónico no se puede cambiar"
               />
               <div className="flex space-x-3 pt-2">
                 <Button
@@ -185,7 +185,7 @@ export default function Profile() {
               <div className="flex items-center space-x-4 py-3 border-b border-gray-100">
                 <Mail className="w-5 h-5 text-gray-400" />
                 <div>
-                  <p className="text-sm text-gray-500">Correo electronico</p>
+                  <p className="text-sm text-gray-500">Correo electrónico</p>
                   <p className="font-medium text-gray-900">{user.email}</p>
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function Profile() {
                 size="sm"
                 onClick={() => setIsChangingPassword(true)}
               >
-                Cambiar Contrasena
+                Cambiar Contraseña
               </Button>
             )}
           </div>
@@ -235,7 +235,7 @@ export default function Profile() {
             <div className="space-y-4">
               <Input
                 type="password"
-                label="Contrasena actual"
+                label="Contraseña actual"
                 value={passwordData.currentPassword}
                 onChange={(e) =>
                   setPasswordData({ ...passwordData, currentPassword: e.target.value })
@@ -243,16 +243,16 @@ export default function Profile() {
               />
               <Input
                 type="password"
-                label="Nueva contrasena"
+                label="Nueva contraseña"
                 value={passwordData.newPassword}
                 onChange={(e) =>
                   setPasswordData({ ...passwordData, newPassword: e.target.value })
                 }
-                helperText="Minimo 6 caracteres"
+                helperText="Mínimo 6 caracteres"
               />
               <Input
                 type="password"
-                label="Confirmar nueva contrasena"
+                label="Confirmar nueva contraseña"
                 value={passwordData.confirmPassword}
                 onChange={(e) =>
                   setPasswordData({ ...passwordData, confirmPassword: e.target.value })
@@ -264,7 +264,7 @@ export default function Profile() {
                   isLoading={isSaving}
                   leftIcon={<Key className="w-4 h-4" />}
                 >
-                  Actualizar Contrasena
+                  Actualizar Contraseña
                 </Button>
                 <Button
                   variant="outline"
@@ -285,7 +285,7 @@ export default function Profile() {
             <div className="flex items-center space-x-4 py-3">
               <Key className="w-5 h-5 text-gray-400" />
               <div>
-                <p className="text-sm text-gray-500">Contrasena</p>
+                <p className="text-sm text-gray-500">Contraseña</p>
                 <p className="font-medium text-gray-900">********</p>
               </div>
             </div>

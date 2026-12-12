@@ -6,14 +6,14 @@ test.describe('Home Page', () => {
 
     // Check hero section
     await expect(page.getByRole('heading', { name: /firmas digitales del futuro/i })).toBeVisible();
-    await expect(page.getByText(/post-cuantica/i).first()).toBeVisible();
+    await expect(page.getByText(/post-cu[aá]ntica/i).first()).toBeVisible();
   });
 
   test('should display features section', async ({ page }) => {
     await page.goto('/');
 
     // Check feature cards
-    await expect(page.getByText(/post-cuantico/i).first()).toBeVisible();
+    await expect(page.getByText(/post-cu[aá]ntico/i).first()).toBeVisible();
     await expect(page.getByText(/seguridad maxima/i)).toBeVisible();
     await expect(page.getByText(/ultra rapido/i)).toBeVisible();
     await expect(page.getByText(/verificacion instantanea/i)).toBeVisible();

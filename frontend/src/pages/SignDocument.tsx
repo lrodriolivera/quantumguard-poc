@@ -39,7 +39,7 @@ const ALGORITHMS = [
   {
     id: 'ML-DSA-87',
     name: 'ML-DSA-87 (Dilithium5)',
-    description: 'Nivel 5 - Maxima proteccion lattice',
+    description: 'Nivel 5 - Máxima protección lattice',
     level: 5,
     family: 'ML-DSA',
     signatureSize: '4.5 KB',
@@ -64,7 +64,7 @@ const ALGORITHMS = [
   {
     id: 'SLH-DSA-SHA2-256s',
     name: 'SLH-DSA-SHA2-256s (SPHINCS+)',
-    description: 'Nivel 5 - Maxima proteccion hash-based',
+    description: 'Nivel 5 - Máxima protección hash-based',
     level: 5,
     family: 'SLH-DSA',
     signatureSize: '29.1 KB',
@@ -195,7 +195,7 @@ export default function SignDocument() {
           <h1 className="text-3xl font-bold text-gray-900">Firmar Documento</h1>
         </div>
         <p className="text-gray-600">
-          Firma tus documentos con tecnologia criptografica post-cuantica.
+          Firma tus documentos con tecnología criptográfica post-cuántica.
         </p>
       </div>
 
@@ -477,11 +477,11 @@ export default function SignDocument() {
                 Firmando documento...
               </h3>
               <p className="text-gray-600 mb-4">
-                Aplicando firma post-cuantica con {selectedAlgorithm}
+                Aplicando firma post-cuántica con {selectedAlgorithm}
               </p>
               <div className="flex items-center justify-center space-x-2 text-sm text-gray-500">
                 <Clock className="w-4 h-4" />
-                <span>Esto tomara solo unos segundos</span>
+                <span>Esto tomará solo unos segundos</span>
               </div>
             </div>
           </CardContent>
@@ -500,7 +500,7 @@ export default function SignDocument() {
                 Documento Firmado Exitosamente
               </h3>
               <p className="text-gray-600 mb-6">
-                Tu documento ha sido firmado con tecnologia post-cuantica.
+                Tu documento ha sido firmado con tecnología post-cuántica.
               </p>
 
               {/* Signature Details */}

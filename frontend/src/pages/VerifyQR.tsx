@@ -127,7 +127,7 @@ export default function VerifyQR() {
       )}
 
       <p className="text-center text-xs text-gray-400 mt-6">
-        Verificación de firma QuantumGuard — Postcuantica
+        Verificación de firma QuantumGuard — Postcuántica
       </p>
     </div>
   );

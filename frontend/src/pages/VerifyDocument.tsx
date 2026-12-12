@@ -113,13 +113,13 @@ export default function VerifyDocument() {
                 <Shield className="w-8 h-8 text-blue-600 flex-shrink-0" />
                 <div>
                   <h4 className="font-medium text-blue-900 mb-1">
-                    Como funciona la verificacion
+                    Cómo funciona la verificación
                   </h4>
                   <ul className="text-sm text-blue-700 space-y-1">
-                    <li>1. Extraemos el documento original, la firma y la clave publica del bundle</li>
-                    <li>2. Verificamos la firma con el algoritmo post-cuantico</li>
+                    <li>1. Extraemos el documento original, la firma y la clave pública del bundle</li>
+                    <li>2. Verificamos la firma con el algoritmo post-cuántico</li>
                     <li>3. Confirmamos la integridad del documento (hash SHA-3-256)</li>
-                    <li>4. Mostramos los detalles de la verificacion</li>
+                    <li>4. Mostramos los detalles de la verificación</li>
                   </ul>
                 </div>
               </div>
@@ -138,11 +138,11 @@ export default function VerifyDocument() {
                 Verificando firma...
               </h3>
               <p className="text-gray-600 mb-4">
-                Analizando el documento y validando la firma criptografica
+                Analizando el documento y validando la firma criptográfica
               </p>
               <div className="flex items-center justify-center space-x-2 text-sm text-gray-500">
                 <Clock className="w-4 h-4" />
-                <span>Esto tomara solo unos segundos</span>
+                <span>Esto tomará solo unos segundos</span>
               </div>
             </div>
           </CardContent>
@@ -173,18 +173,18 @@ export default function VerifyDocument() {
                   isValid ? 'text-green-700' : 'text-red-700'
                 }`}
               >
-                {isValid ? 'Firma Valida' : 'Firma Invalida'}
+                {isValid ? 'Firma Válida' : 'Firma Inválida'}
               </h3>
               <p className="text-gray-600 mb-6">
                 {isValid
-                  ? 'El documento tiene una firma post-cuantica valida, emitida por QuantumGuard, y no ha sido modificado.'
+                  ? 'El documento tiene una firma post-cuántica válida, emitida por QuantumGuard, y no ha sido modificado.'
                   : result.reason || 'No se pudo verificar la firma del documento o ha sido alterado.'}
               </p>
 
               {/* Verification Details */}
               <div className="bg-gray-50 rounded-xl p-6 mb-6 text-left max-w-md mx-auto">
                 <h4 className="font-medium text-gray-900 mb-4">
-                  Detalles de verificacion:
+                  Detalles de verificación:
                 </h4>
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">

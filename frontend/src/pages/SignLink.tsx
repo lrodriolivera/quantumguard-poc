@@ -276,7 +276,7 @@ export default function SignLink() {
       )}
 
       <p className="text-center text-xs text-gray-400 mt-6">
-        Firma electrónica respaldada por QuantumGuard — Postcuantica
+        Firma electrónica respaldada por QuantumGuard — Postcuántica
       </p>
     </div>
   );

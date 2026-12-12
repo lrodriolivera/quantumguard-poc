@@ -25,7 +25,7 @@ export default function FileUpload({
       setError(null);
 
       if (file.size > maxSize) {
-        setError(`El archivo excede el limite de ${Math.round(maxSize / 1024 / 1024)}MB`);
+        setError(`El archivo excede el límite de ${Math.round(maxSize / 1024 / 1024)}MB`);
         return false;
       }
 

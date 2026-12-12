@@ -41,7 +41,7 @@ export async function login(page: Page, email?: string, password?: string) {
 
   // Try up to 3 times with increasing waits (rate-limit handling)
   for (let attempt = 0; attempt < 3; attempt++) {
-    await page.click('button:has-text("Iniciar Sesion")');
+    await page.click('button:has-text("Iniciar Sesión")');
     try {
       await page.waitForURL('**/dashboard', { timeout: 10_000 });
       return; // success
