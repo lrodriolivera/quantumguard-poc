@@ -53,7 +53,7 @@ function layout(title: string, bodyHtml: string): string {
       <p style="font-size:13px;font-weight:800;letter-spacing:-0.3px;color:#2743e0;margin:0 0 20px;">QuantumGuard</p>
       <h1 style="font-size:19px;margin:0 0 16px;color:#12141c;">${escapeHtml(title)}</h1>
       ${bodyHtml}
-      <p style="font-size:11.5px;color:#8a8f9c;margin-top:28px;">Firma post-cuántica QuantumGuard · Postcuantica</p>
+      <p style="font-size:11.5px;color:#8a8f9c;margin-top:28px;">Firma post-cuántica QuantumGuard · Postcuántica</p>
     </div>
   </body></html>`;
 }
